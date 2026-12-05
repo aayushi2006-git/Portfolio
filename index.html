@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aayushi | Full Stack Developer</title>
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="max-w-5xl mx-auto px-5 h-16 flex items-center justify-between">
+    <a href="#home" class="font-extrabold text-lg" style="color:var(--accent)">Aayushi<span style="color:var(--text)">.dev</span></a>
+    <div class="hidden md:flex items-center gap-7">
+      <a class="link" href="#home">Home</a><a class="link" href="#about">About</a><a class="link" href="#projects">Projects</a><a class="link" href="#skills">Skills</a><a class="link" href="#contact">Contact</a>
+      <button id="theme" class="card px-3 py-1 text-sm" aria-label="Toggle theme">◐</button>
+    </div>
+    <div class="flex md:hidden items-center gap-2">
+      <button id="theme2" class="card px-3 py-1 text-sm" aria-label="Toggle theme">◐</button>
+      <button id="menu" class="card px-3 py-1 text-lg" aria-label="Menu">☰</button>
+    </div>
+  </div>
+  <div id="mobile" class="hidden md:hidden px-5 pb-4 flex-col gap-3" style="border-top:1px solid var(--border)">
+    <a class="link block pt-3" href="#home">Home</a><a class="link block" href="#about">About</a><a class="link block" href="#projects">Projects</a><a class="link block" href="#skills">Skills</a><a class="link block" href="#contact">Contact</a>
+  </div>
+</nav>
+
+<main>
+<!-- HOME -->
+<section id="home" style="padding-top:9rem">
+  <div class="max-w-5xl mx-auto px-5 grid md:grid-cols-2 gap-10 items-center">
+    <div>
+      <span class="chip">Open to fresher roles</span>
+      <h1 class="text-4xl md:text-5xl font-extrabold mt-4 leading-tight">Hi, I'm <span style="color:var(--accent)">Aayushi</span>,<br>a Full Stack Developer.</h1>
+      <p class="muted mt-5 text-lg">I build clean, responsive web apps with the MERN stack and AI integrations, and I'm sharpening my Java and problem-solving skills for my first software developer role.</p>
+      <div class="flex flex-wrap gap-3 mt-8">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+      </div>
+    </div>
+    <div class="card p-6 font-mono text-sm leading-7" aria-hidden="true">
+      <div class="flex gap-2 mb-3"><span class="w-3 h-3 rounded-full" style="background:#f87171"></span><span class="w-3 h-3 rounded-full" style="background:#fbbf24"></span><span class="w-3 h-3 rounded-full" style="background:#34d399"></span></div>
+      <div><span style="color:var(--accent)">const</span> developer = {</div>
+      <div class="pl-5">name: <span style="color:#10b981">"Aayushi"</span>,</div>
+      <div class="pl-5">location: <span style="color:#10b981">"Nagpur, India"</span>,</div>
+      <div class="pl-5">stack: [<span style="color:#10b981">"React"</span>, <span style="color:#10b981">"Node"</span>, <span style="color:#10b981">"MongoDB"</span>],</div>
+      <div class="pl-5">learning: <span style="color:#10b981">"Java + DSA"</span></div>
+      <div>};</div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="max-w-5xl mx-auto px-5 fade">
+    <h2 class="title">About Me</h2><div class="bar"></div>
+    <div class="grid md:grid-cols-5 gap-8">
+      <div class="md:col-span-3 muted space-y-4">
+        <p>I'm a BCA graduate from Vivekanand Vigyan Mahavidhalay affliated with Barkatullah University, based in Bhopal. I hold a Full Stack Web Development certification from The Tools Institute (2025), where I learned to take an idea from UI to database to deployment.</p>
+        <p>Beyond web development, I'm building a strong base in Java, data structures and algorithms, and DBMS, because I enjoy understanding how things work under the hood, not just making them work.</p>
+        <p>I'm looking for an entry-level software developer role where I can contribute, learn from experienced engineers, and grow quickly.</p>
+      </div>
+      <div class="md:col-span-2 grid gap-4">
+        <div class="card p-5"><div class="text-sm muted">Education</div><div class="font-semibold">BCA, Barkatullah University</div></div>
+        <div class="card p-5"><div class="text-sm muted">Certification</div><div class="font-semibold">Full Stack Web Development, 2025</div></div>
+        <div class="card p-5"><div class="text-sm muted">Location</div><div class="font-semibold">Nagpur, Maharashtra </div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="max-w-5xl mx-auto px-5 fade">
+    <h2 class="title">Projects</h2>
+    <div class="bar"></div>
+
+    <div class="grid md:grid-cols-2 gap-6">
+
+      <article class="card p-6 flex flex-col">
+        <h3 class="text-xl font-bold">PrepMate AI</h3>
+        <p class="muted mt-2 flex-1">An AI-powered interview preparation platform. Uses Google Gemini with Zod-validated structured output, cookie-based JWT authentication, and Puppeteer for PDF report generation.</p>
+
+        <div class="flex flex-wrap gap-2 mt-4">
+          <span class="chip">React</span>
+          <span class="chip">Node.js</span>
+          <span class="chip">MongoDB</span>
+          <span class="chip">Gemini API</span>
+        </div>
+
+        <div class="flex gap-4 mt-5 font-semibold text-sm">
+          <a href="https://github.com/aayushi2006-git/PrepMate-AI" target="_blank" rel="noopener noreferrer" style="color:var(--accent)">GitHub →</a>
+        </div>
+      </article>
+
+      <article class="card p-6 flex flex-col">
+        <h3 class="text-xl font-bold">Netflix Clone</h3>
+        <p class="muted mt-2 flex-1">Developed a Netflix-inspired responsive web interface using HTML and CSS. Designed the homepage with a navigation bar, banner section, movie categories, and FAQ section, focusing on layout, styling, and user-friendly design.</p>
+
+        <div class="flex flex-wrap gap-2 mt-4">
+          <span class="chip">HTML</span>
+          <span class="chip">CSS</span>
+        </div>
+
+        <div class="flex gap-4 mt-5 font-semibold text-sm">
+          <a href="https://github.com/aayushi2006-git/Netflix_Clone" target="_blank" rel="noopener noreferrer" style="color:var(--accent)">GitHub →</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="max-w-5xl mx-auto px-5 fade">
+    <h2 class="title">Skills</h2><div class="bar"></div>
+    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4 text-center">
+      <div class="card p-5"><div class="ico" style="background:#e34f26">5</div><div class="font-semibold text-sm">HTML5</div></div>
+      <div class="card p-5"><div class="ico" style="background:#1572b6">3</div><div class="font-semibold text-sm">CSS3</div></div>
+      <div class="card p-5"><div class="ico" style="background:#f7df1e;color:#222">JS</div><div class="font-semibold text-sm">JavaScript</div></div>
+      <div class="card p-5">
+        <div class="ico" style="background:#20232a">
+          <svg width="32" height="32" viewBox="-12 -12 24 24" fill="none" stroke="#61dafb" stroke-width="1.2"><ellipse rx="10" ry="4"/><ellipse rx="10" ry="4" transform="rotate(60)"/><ellipse rx="10" ry="4" transform="rotate(120)"/><circle r="1.8" fill="#61dafb" stroke="none"/></svg>
+        </div><div class="font-semibold text-sm">React</div>
+      </div>
+      <div class="card p-5">
+        <div class="ico" style="background:#0f172a">
+          <svg width="30" height="30" viewBox="0 0 54 33" fill="#38bdf8"><path d="M27 0c-7.2 0-11.7 3.6-13.5 10.8 2.7-3.6 5.85-4.95 9.45-4.05 2.05.52 3.52 2.01 5.14 3.65C30.74 13.15 33.8 16.2 40.5 16.2c7.2 0 11.7-3.6 13.5-10.8-2.7 3.6-5.85 4.95-9.45 4.05-2.05-.52-3.52-2.01-5.14-3.65C36.76 3.05 33.7 0 27 0zM13.5 16.2C6.3 16.2 1.8 19.8 0 27c2.7-3.6 5.85-4.95 9.45-4.05 2.05.52 3.52 2.01 5.14 3.65C17.24 29.35 20.3 32.4 27 32.4c7.2 0 11.7-3.6 13.5-10.8-2.7 3.6-5.85 4.95-9.45 4.05-2.05-.52-3.52-2.01-5.14-3.65C23.26 19.25 20.2 16.2 13.5 16.2z"/></svg>
+        </div><div class="font-semibold text-sm">Tailwind CSS</div>
+      </div>
+      <div class="card p-5"><div class="ico" style="background:#5382a1">Jv</div><div class="font-semibold text-sm">Java</div></div>
+      <div class="card p-5"><div class="ico" style="background:#6db33f">E</div><div class="font-semibold text-sm">Express.js</div></div>
+      <div class="card p-5"><div class="ico" style="background:#3c873a">N</div><div class="font-semibold text-sm">Node.js</div></div>
+      <div class="card p-5"><div class="ico" style="background:#47a248">Mg</div><div class="font-semibold text-sm">MongoDB</div></div>
+      <div class="card p-5"><div class="ico" style="background:#f05032">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><circle cx="6" cy="5" r="2"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="9" r="2"/><path d="M6 7v10M18 11c0 4-6 3-12 6"/></svg>
+      </div><div class="font-semibold text-sm">Git &amp; GitHub</div></div>
+    </div>
+    <p class="muted text-sm text-center mt-6">Also working on: Data Structures &amp; Algorithms in Java · DBMS · REST APIs · JWT Auth</p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="max-w-5xl mx-auto px-5 fade">
+    <h2 class="title">Get In Touch</h2><div class="bar"></div>
+    <div class="grid md:grid-cols-2 gap-8">
+      <div>
+        <p class="muted mb-6">Have an opportunity, a question, or just want to say hi? My inbox is open.</p>
+        <div class="space-y-3">
+          <a href="mailto:aayushiambadkar@gmail.com" class="card p-4 flex items-center gap-3 block">✉️ <span>aayushiambadkar@gmail.com</span></a>
+          <a href="https://www.linkedin.com/in/aayushi-ambadkar" class="card p-4 flex items-center gap-3 block">💼 <span>linkedin.com/in/aayushi-ambadkar</span></a>
+          <a href="https://github.com/aayushi2006-git" class="card p-4 flex items-center gap-3 block">🐙 <span>github.com/aayushi2006-git</span></a>
+        </div>
+      </div>
+      <form id="form" class="card p-6 space-y-4" novalidate>
+        <input id="n" placeholder="Your name" aria-label="Name">
+        <input id="e" type="email" placeholder="Your email" aria-label="Email">
+        <textarea id="m" rows="4" placeholder="Your message" aria-label="Message"></textarea>
+        <button type="submit" class="btn btn-primary w-full">Send Message</button>
+        <p id="note" class="text-sm text-center" style="color:var(--accent)"></p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="text-center muted text-sm py-8" style="border-top:1px solid var(--border)">© 2026 Aayushi · Built with HTML, CSS &amp; JavaScript</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
